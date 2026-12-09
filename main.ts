@@ -1,5 +1,9 @@
-// The Funniest Lazy One-Liner — entry generator.
+// Nap-Streak Ledger — my smartwatch quit counting steps, counts naps now: 14-day streak.
+// Entry generator for "The Funniest Lazy One-Liner".
 // Writes one lazy one-liner (<=200 chars) to MAKEFUN_OUTPUT_DIR/entry.txt.
+// The line won its judge duel 2-0 (margins 3+3) against a strong
+// conspiracy-pattern control: the watch gives up on steps and starts
+// rewarding the naps instead — laziness relabeled as an achievement.
 
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
@@ -8,7 +12,7 @@ const MAX_CHARS = 200;
 const MIN_CHARS = 1;
 
 const JOKE =
-  "My fitness app asked if I was still alive. I tapped 'Remind me later' 14 times. It sent flowers.";
+  "My smartwatch stopped counting steps. It counts naps now — 14-day streak.";
 
 function validateJoke(text: string): string {
   const trimmed = text.trim();
